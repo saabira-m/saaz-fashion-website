@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAAZ | Checkout page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="checkout-page">
+    <label for="cust-name">Customer Name:</label>
+    <input type="text" id="cust-name" class="cust-name"><br>
+    <label for="mobile">Mobile Number:</label>
+    <input type="tel" id="mobile" class="mobile"><br>
+    <label for="address">Delivery Address:</label>
+    <textarea id="address" rows="4" cols="30"></textarea><br><br>
+    <h2>Order Summary</h2><br>
+    <div id="order-summary"></div><br>
+    <h3>Total Amount: ₹<span id="checkout-total">0</span></h3><br>
+    <button type="button" id="place-order">Place Order</button><br>
+    <p id="order-message"></p><br><br>
+    <a href="index.html" class="continue-shopping">Home</a>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
